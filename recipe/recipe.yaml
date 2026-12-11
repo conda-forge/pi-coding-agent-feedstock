@@ -1,6 +1,6 @@
 context:
   name: pi-coding-agent
-  version: "1.9.0"
+  version: "1.9.1"
 
 package:
   name: pi-coding-agent
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-${{ version }}.tgz
-    sha256: 1e73d83e8bf69887893a3beafc0e5facf2f254772f971cd34ea8767b192f6bdd
+    sha256: 35f8dcc9b9b33cdde3411fa2ce8068a9914217a3445a5fbb33d825e68e4f3aa4
   - url: https://raw.githubusercontent.com/earendil-works/pi/main/LICENSE
     sha256: 4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7
     file_name: LICENSE
